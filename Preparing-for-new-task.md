@@ -1,6 +1,9 @@
 1. Clone git repository...
 
         git clone https://github.com/teclamat/snake_game.git
+        cd snake_game
+        git config --local user.name "Name Surname"
+        git config --local user.email "commiting_user@domain.com"
 
 1. ...or synchronize remote changes with
 
