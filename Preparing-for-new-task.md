@@ -15,7 +15,7 @@
 
         git checkout -b snake/###/1
 
-3. Track remore master branch
+3. Track remote master branch
 
         git branch -u origin/master
 
